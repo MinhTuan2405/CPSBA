@@ -13,6 +13,7 @@ Mô hình As-Is là mô hình sơ bộ, dựng từ tài liệu công khai và h
 | `drawio/` | Mười hai sơ đồ ở định dạng draw.io, chuyển từ các tệp trong `bpmn/`, mở bằng draw.io (diagrams.net) |
 | `description/` | Mô tả nghiệp vụ của từng sơ đồ: tệp `CPS_asis_*` cho As-Is, tệp `CPS_tobe_*` cho To-Be |
 | `bottle_neck/` | Điểm nghẽn tiềm ẩn của từng sơ đồ As-Is và đề xuất cách giải quyết, bắt đầu từ [`bottle_neck/README.md`](bottle_neck/README.md) |
+| `report/` | Nội dung viết để đưa vào báo cáo: [bản rút gọn các vấn đề của mô hình As-Is, nguyên nhân và đề xuất giải pháp](report/CPS_report_bottleneck.md) |
 | `nghiep-vu.md` | Bản mô tả nghiệp vụ As-Is đầy đủ |
 | `CellphoneS_AsIs_danh-muc.md` | Danh mục bước theo mức độ chắc chắn, bảng đối chiếu nguồn, danh sách cần khảo sát, kết quả kiểm tra của bản As-Is |
 | `promptASIS.md` | Đề bài và quy tắc vẽ sơ đồ As-Is |
