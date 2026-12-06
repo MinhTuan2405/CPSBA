@@ -15,20 +15,18 @@ const EFFECT = ['Thời gian bảo hành,', 'sửa chữa bị kéo dài'];
 // Mỗi nhánh: tên nhóm 6M, tên tiếng Việt, và các nguyên nhân (mỗi nguyên nhân là các dòng chữ).
 // Nguyên nhân xếp từ đầu nhánh (xa trục) vào đến trục.
 const TOP = [
+  // Nhánh Machine để trống: không ghi nhận nguyên nhân nào thuộc nhóm công cụ.
+  { name: 'Machine', vi: 'Công cụ', causes: [] },
   { name: 'Measurement', vi: 'Theo dõi, đo lường', causes: [
     ['Chỉ 1 trong 12 chỗ chờ', 'có hạn thời gian'],
     ['Không ghi lại lúc giao,', 'lúc nhận máy'],
+    ['Báo khách một lần, không', 'kiểm tra tin đã đến chưa'],
     ['Chờ quá lâu cũng', 'không ai nhắc'],
   ] },
   { name: 'Material', vi: 'Hồ sơ, giấy tờ', causes: [
     ['Thông tin trên phiếu', 'ghi thiếu hoặc sai'],
     ['Phiếu tiếp nhận là căn cứ', 'duy nhất để nhận máy'],
     ['Tra không ra', 'thông tin bảo hành'],
-  ] },
-  { name: 'Machine', vi: 'Công cụ', causes: [
-    ['Khách không được báo theo', 'từng mốc, phải tự tra cứu'],
-    ['Báo giá không có kênh', 'để khách trả lời ngay'],
-    ['Không biết tin báo', 'đã đến khách chưa'],
   ] },
 ];
 const BOTTOM = [
@@ -44,6 +42,7 @@ const BOTTOM = [
   ] },
   { name: 'Method', vi: 'Cách làm', causes: [
     ['Tình huống bất thường', 'không có bước tiếp theo'],
+    ['Khách không được báo theo', 'từng mốc, phải tự tra cứu'],
     ['Hướng dẫn sao lưu, xem linh kiện', 'đều làm quá muộn'],
     ['Máy qua tay nhiều lần'],
   ] },
@@ -51,8 +50,8 @@ const BOTTOM = [
 
 // ---- Kích thước ----
 const W = 1500;
-const H = 800;
-const CY = 400; // trục chính
+const H = 840;
+const CY = 420; // trục chính
 const SPINE_X0 = 30;
 const SPINE_W = 10;
 const EFFECT_CX = 1348;
@@ -60,7 +59,7 @@ const EFFECT_RX = 140;
 const EFFECT_RY = 68;
 const COLS = [420, 790, 1160]; // chỗ nhánh gặp trục
 const BONE_DX = 110; // nhánh lệch sang trái chừng này
-const BONE_H = 300; // nhánh cao chừng này
+const BONE_H = 320; // nhánh cao chừng này
 const BOX_W = 190;
 const BOX_H = 60;
 const FONT = 'Arial, Helvetica, sans-serif';
