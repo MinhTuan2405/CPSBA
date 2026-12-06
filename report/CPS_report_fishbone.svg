@@ -1,88 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="840" viewBox="0 0 1500 840" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="fishbone-title fishbone-desc">
-  <title id="fishbone-title">Sơ đồ nhân quả theo mô hình 6M</title>
-  <desc id="fishbone-desc">Sáu nhóm nguyên nhân làm thời gian bảo hành, sửa chữa bị kéo dài.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="840" viewBox="0 0 1300 840" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="fishbone-title fishbone-desc">
+  <title id="fishbone-title">Sơ đồ nhân quả</title>
+  <desc id="fishbone-desc">Bốn nguyên nhân làm thời gian bảo hành, sửa chữa bị kéo dài.</desc>
   <defs>
     <marker id="fb-arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 z" fill="#111111"/></marker>
     <marker id="fb-arrow-small" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#111111"/></marker>
   </defs>
-  <rect width="1500" height="840" fill="#ffffff"/>
-  <line x1="30" y1="420" x2="1176" y2="420" stroke="#3d6de0" stroke-width="10"/>
-  <path d="M1176,404 L1206,420 L1176,436 z" fill="#3d6de0"/>
-  <line x1="310" y1="100" x2="420" y2="414" stroke="#111111" stroke-width="2.4" marker-end="url(#fb-arrow)"/>
-  <line x1="680" y1="100" x2="790" y2="414" stroke="#111111" stroke-width="2.4" marker-end="url(#fb-arrow)"/>
-  <line x1="491.3" y1="162.8" x2="700" y2="162.8" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
-  <line x1="519.7" y1="225.6" x2="722" y2="225.6" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
-  <line x1="511.4" y1="288.4" x2="744" y2="288.4" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
-  <line x1="595" y1="351.2" x2="766" y2="351.2" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
-  <line x1="1050" y1="100" x2="1160" y2="414" stroke="#111111" stroke-width="2.4" marker-end="url(#fb-arrow)"/>
-  <line x1="888.3" y1="178.5" x2="1075.5" y2="178.5" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
-  <line x1="874.2" y1="257" x2="1103" y2="257" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
-  <line x1="953.6" y1="335.5" x2="1130.5" y2="335.5" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
-  <line x1="310" y1="740" x2="420" y2="426" stroke="#111111" stroke-width="2.4" marker-end="url(#fb-arrow)"/>
-  <line x1="141.8" y1="661.5" x2="335.5" y2="661.5" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
-  <line x1="119.3" y1="583" x2="363" y2="583" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
-  <line x1="172.3" y1="504.5" x2="390.5" y2="504.5" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
-  <line x1="680" y1="740" x2="790" y2="426" stroke="#111111" stroke-width="2.4" marker-end="url(#fb-arrow)"/>
-  <line x1="452.3" y1="661.5" x2="705.5" y2="661.5" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
-  <line x1="520.2" y1="583" x2="733" y2="583" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
-  <line x1="568.6" y1="504.5" x2="760.5" y2="504.5" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
-  <line x1="1050" y1="740" x2="1160" y2="426" stroke="#111111" stroke-width="2.4" marker-end="url(#fb-arrow)"/>
-  <line x1="849.8" y1="677.2" x2="1070" y2="677.2" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
-  <line x1="840.6" y1="614.4" x2="1092" y2="614.4" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
-  <line x1="821.1" y1="551.6" x2="1114" y2="551.6" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
-  <line x1="933.7" y1="488.8" x2="1136" y2="488.8" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
-  <text x="684" y="184.8" font-size="17" text-anchor="end" fill="#111111">Chỉ 1 trong 12 chỗ chờ</text>
-  <text x="684" y="205.8" font-size="17" text-anchor="end" fill="#111111">có hạn thời gian</text>
-  <text x="706" y="247.6" font-size="17" text-anchor="end" fill="#111111">Không ghi lại lúc giao,</text>
-  <text x="706" y="268.6" font-size="17" text-anchor="end" fill="#111111">lúc nhận máy</text>
-  <text x="728" y="310.4" font-size="17" text-anchor="end" fill="#111111">Báo khách một lần, không</text>
-  <text x="728" y="331.4" font-size="17" text-anchor="end" fill="#111111">kiểm tra tin đã đến chưa</text>
-  <text x="750" y="373.2" font-size="17" text-anchor="end" fill="#111111">Chờ quá lâu cũng</text>
-  <text x="750" y="394.2" font-size="17" text-anchor="end" fill="#111111">không ai nhắc</text>
-  <text x="1059.5" y="200.5" font-size="17" text-anchor="end" fill="#111111">Thông tin trên phiếu</text>
-  <text x="1059.5" y="221.5" font-size="17" text-anchor="end" fill="#111111">ghi thiếu hoặc sai</text>
-  <text x="1087" y="279" font-size="17" text-anchor="end" fill="#111111">Phiếu tiếp nhận là căn cứ</text>
-  <text x="1087" y="300" font-size="17" text-anchor="end" fill="#111111">duy nhất để nhận máy</text>
-  <text x="1114.5" y="357.5" font-size="17" text-anchor="end" fill="#111111">Tra không ra</text>
-  <text x="1114.5" y="378.5" font-size="17" text-anchor="end" fill="#111111">thông tin bảo hành</text>
-  <text x="319.5" y="630.5" font-size="17" text-anchor="end" fill="#111111">Nơi sửa còn phục vụ</text>
-  <text x="319.5" y="651.5" font-size="17" text-anchor="end" fill="#111111">khách đến trực tiếp</text>
-  <text x="347" y="552" font-size="17" text-anchor="end" fill="#111111">Khách chậm trả lời báo giá,</text>
-  <text x="347" y="573" font-size="17" text-anchor="end" fill="#111111">chậm đến nhận máy</text>
-  <text x="374.5" y="473.5" font-size="17" text-anchor="end" fill="#111111">Phụ thuộc hãng,</text>
-  <text x="374.5" y="494.5" font-size="17" text-anchor="end" fill="#111111">không biết bao giờ xong</text>
-  <text x="689.5" y="630.5" font-size="17" text-anchor="end" fill="#111111">Không ai được giao hẳn việc</text>
-  <text x="689.5" y="651.5" font-size="17" text-anchor="end" fill="#111111">giao nhận máy, báo khách</text>
-  <text x="717" y="552" font-size="17" text-anchor="end" fill="#111111">Nhân viên phải tự đoán</text>
-  <text x="717" y="573" font-size="17" text-anchor="end" fill="#111111">cách xử lý tại quầy</text>
-  <text x="744.5" y="473.5" font-size="17" text-anchor="end" fill="#111111">Nhân viên cửa hàng</text>
-  <text x="744.5" y="494.5" font-size="17" text-anchor="end" fill="#111111">làm gần hết mọi việc</text>
-  <text x="1054" y="646.2" font-size="17" text-anchor="end" fill="#111111">Tình huống bất thường</text>
-  <text x="1054" y="667.2" font-size="17" text-anchor="end" fill="#111111">không có bước tiếp theo</text>
-  <text x="1076" y="583.4" font-size="17" text-anchor="end" fill="#111111">Khách không được báo theo</text>
-  <text x="1076" y="604.4" font-size="17" text-anchor="end" fill="#111111">từng mốc, phải tự tra cứu</text>
-  <text x="1098" y="520.6" font-size="17" text-anchor="end" fill="#111111">Hướng dẫn sao lưu, xem linh kiện</text>
-  <text x="1098" y="541.6" font-size="17" text-anchor="end" fill="#111111">đều làm quá muộn</text>
-  <text x="1120" y="478.8" font-size="17" text-anchor="end" fill="#111111">Máy qua tay nhiều lần</text>
-  <rect x="215" y="40" width="190" height="60" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
-  <text x="310" y="66" font-size="17" font-weight="700" text-anchor="middle" fill="#111111">Machine</text>
-  <text x="310" y="87" font-size="15" text-anchor="middle" fill="#111111">Công cụ</text>
-  <rect x="585" y="40" width="190" height="60" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
-  <text x="680" y="66" font-size="17" font-weight="700" text-anchor="middle" fill="#111111">Measurement</text>
-  <text x="680" y="87" font-size="15" text-anchor="middle" fill="#111111">Theo dõi, đo lường</text>
-  <rect x="955" y="40" width="190" height="60" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
-  <text x="1050" y="66" font-size="17" font-weight="700" text-anchor="middle" fill="#111111">Material</text>
-  <text x="1050" y="87" font-size="15" text-anchor="middle" fill="#111111">Hồ sơ, giấy tờ</text>
-  <rect x="215" y="740" width="190" height="60" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
-  <text x="310" y="766" font-size="17" font-weight="700" text-anchor="middle" fill="#111111">Milieu</text>
-  <text x="310" y="787" font-size="15" text-anchor="middle" fill="#111111">Môi trường bên ngoài</text>
-  <rect x="585" y="740" width="190" height="60" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
-  <text x="680" y="766" font-size="17" font-weight="700" text-anchor="middle" fill="#111111">Man</text>
-  <text x="680" y="787" font-size="15" text-anchor="middle" fill="#111111">Con người</text>
-  <rect x="955" y="740" width="190" height="60" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
-  <text x="1050" y="766" font-size="17" font-weight="700" text-anchor="middle" fill="#111111">Method</text>
-  <text x="1050" y="787" font-size="15" text-anchor="middle" fill="#111111">Cách làm</text>
-  <ellipse cx="1348" cy="420" rx="140" ry="68" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
-  <text x="1348" y="414" font-size="19" font-weight="700" text-anchor="middle" fill="#111111">Thời gian bảo hành,</text>
-  <text x="1348" y="440" font-size="19" font-weight="700" text-anchor="middle" fill="#111111">sửa chữa bị kéo dài</text>
+  <rect width="1300" height="840" fill="#ffffff"/>
+  <line x1="30" y1="420" x2="976" y2="420" stroke="#3d6de0" stroke-width="10"/>
+  <path d="M976,404 L1006,420 L976,436 z" fill="#3d6de0"/>
+  <line x1="390" y1="100" x2="500" y2="414" stroke="#111111" stroke-width="2.4" marker-end="url(#fb-arrow)"/>
+  <line x1="135.8" y1="162.8" x2="410" y2="162.8" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
+  <line x1="231.5" y1="225.6" x2="432" y2="225.6" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
+  <line x1="200" y1="288.4" x2="454" y2="288.4" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
+  <line x1="288.8" y1="351.2" x2="476" y2="351.2" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
+  <line x1="850" y1="100" x2="960" y2="414" stroke="#111111" stroke-width="2.4" marker-end="url(#fb-arrow)"/>
+  <line x1="613.7" y1="162.8" x2="870" y2="162.8" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
+  <line x1="693.6" y1="225.6" x2="892" y2="225.6" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
+  <line x1="703.2" y1="288.4" x2="914" y2="288.4" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
+  <line x1="700.8" y1="351.2" x2="936" y2="351.2" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
+  <line x1="390" y1="740" x2="500" y2="426" stroke="#111111" stroke-width="2.4" marker-end="url(#fb-arrow)"/>
+  <line x1="181.2" y1="677.2" x2="410" y2="677.2" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
+  <line x1="197.8" y1="614.4" x2="432" y2="614.4" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
+  <line x1="214" y1="551.6" x2="454" y2="551.6" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
+  <line x1="225.4" y1="488.8" x2="476" y2="488.8" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
+  <line x1="850" y1="740" x2="960" y2="426" stroke="#111111" stroke-width="2.4" marker-end="url(#fb-arrow)"/>
+  <line x1="664" y1="677.2" x2="870" y2="677.2" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
+  <line x1="701.2" y1="614.4" x2="892" y2="614.4" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
+  <line x1="681.6" y1="551.6" x2="914" y2="551.6" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
+  <line x1="759.1" y1="488.8" x2="936" y2="488.8" stroke="#111111" stroke-width="1.2" marker-end="url(#fb-arrow-small)"/>
+  <text x="394" y="184.8" font-size="17" text-anchor="end" fill="#111111">Nhân viên phải đoán cách xử lý</text>
+  <text x="394" y="205.8" font-size="17" text-anchor="end" fill="#111111">khi máy chưa được kiểm tra</text>
+  <text x="416" y="247.6" font-size="17" text-anchor="end" fill="#111111">Đoán sai thì khâu sau</text>
+  <text x="416" y="268.6" font-size="17" text-anchor="end" fill="#111111">phải làm lại</text>
+  <text x="438" y="310.4" font-size="17" text-anchor="end" fill="#111111">Khách không được nói trước</text>
+  <text x="438" y="331.4" font-size="17" text-anchor="end" fill="#111111">là có thể phải trả tiền</text>
+  <text x="460" y="373.2" font-size="17" text-anchor="end" fill="#111111">Thông tin trên phiếu</text>
+  <text x="460" y="394.2" font-size="17" text-anchor="end" fill="#111111">ghi thiếu hoặc sai</text>
+  <text x="854" y="184.8" font-size="17" text-anchor="end" fill="#111111">Cửa hàng chỉ nhận rồi gửi đi,</text>
+  <text x="854" y="205.8" font-size="17" text-anchor="end" fill="#111111">máy qua tay bốn lần</text>
+  <text x="876" y="247.6" font-size="17" text-anchor="end" fill="#111111">Máy nằm ở cửa hàng</text>
+  <text x="876" y="268.6" font-size="17" text-anchor="end" fill="#111111">chờ được gửi đi</text>
+  <text x="898" y="310.4" font-size="17" text-anchor="end" fill="#111111">Lúc giao, lúc nhận máy</text>
+  <text x="898" y="331.4" font-size="17" text-anchor="end" fill="#111111">không ai ghi lại</text>
+  <text x="920" y="373.2" font-size="17" text-anchor="end" fill="#111111">Sửa xong phải đợi máy về</text>
+  <text x="920" y="394.2" font-size="17" text-anchor="end" fill="#111111">cửa hàng mới báo khách</text>
+  <text x="394" y="646.2" font-size="17" text-anchor="end" fill="#111111">Báo khách đến nhận máy</text>
+  <text x="394" y="667.2" font-size="17" text-anchor="end" fill="#111111">một lần, không nhắc lại</text>
+  <text x="416" y="583.4" font-size="17" text-anchor="end" fill="#111111">Khách đồng ý rồi mới xem</text>
+  <text x="416" y="604.4" font-size="17" text-anchor="end" fill="#111111">có linh kiện không</text>
+  <text x="438" y="520.6" font-size="17" text-anchor="end" fill="#111111">Chờ khách đồng ý báo giá,</text>
+  <text x="438" y="541.6" font-size="17" text-anchor="end" fill="#111111">không có hạn trả lời</text>
+  <text x="460" y="457.8" font-size="17" text-anchor="end" fill="#111111">Khách đến quầy mới biết</text>
+  <text x="460" y="478.8" font-size="17" text-anchor="end" fill="#111111">phải sao lưu, thoát tài khoản</text>
+  <text x="854" y="646.2" font-size="17" text-anchor="end" fill="#111111">Máy trả về còn lỗi,</text>
+  <text x="854" y="667.2" font-size="17" text-anchor="end" fill="#111111">không có bước sửa lại</text>
+  <text x="876" y="583.4" font-size="17" text-anchor="end" fill="#111111">Khách mất phiếu thì</text>
+  <text x="876" y="604.4" font-size="17" text-anchor="end" fill="#111111">không lấy được máy</text>
+  <text x="898" y="520.6" font-size="17" text-anchor="end" fill="#111111">Không rõ ai được kết luận</text>
+  <text x="898" y="541.6" font-size="17" text-anchor="end" fill="#111111">đổi máy mới</text>
+  <text x="920" y="457.8" font-size="17" text-anchor="end" fill="#111111">Tra không ra</text>
+  <text x="920" y="478.8" font-size="17" text-anchor="end" fill="#111111">thông tin bảo hành</text>
+  <rect x="258" y="40" width="264" height="60" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+  <text x="390" y="66" font-size="16" font-weight="700" text-anchor="middle" fill="#111111">Ở quầy phải quyết định</text>
+  <text x="390" y="87" font-size="16" font-weight="700" text-anchor="middle" fill="#111111">khi chưa đủ thông tin</text>
+  <rect x="718" y="40" width="264" height="60" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+  <text x="850" y="66" font-size="16" font-weight="700" text-anchor="middle" fill="#111111">Máy qua tay nhiều lần</text>
+  <text x="850" y="87" font-size="16" font-weight="700" text-anchor="middle" fill="#111111">mà không ai ghi lại</text>
+  <rect x="258" y="740" width="264" height="60" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+  <text x="390" y="766" font-size="16" font-weight="700" text-anchor="middle" fill="#111111">Chờ khách mà không có hạn,</text>
+  <text x="390" y="787" font-size="16" font-weight="700" text-anchor="middle" fill="#111111">không ai nhắc</text>
+  <rect x="718" y="740" width="264" height="60" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+  <text x="850" y="766" font-size="16" font-weight="700" text-anchor="middle" fill="#111111">Tình huống bất thường</text>
+  <text x="850" y="787" font-size="16" font-weight="700" text-anchor="middle" fill="#111111">không có cách xử lý</text>
+  <ellipse cx="1148" cy="420" rx="140" ry="68" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+  <text x="1148" y="414" font-size="19" font-weight="700" text-anchor="middle" fill="#111111">Thời gian bảo hành,</text>
+  <text x="1148" y="440" font-size="19" font-weight="700" text-anchor="middle" fill="#111111">sửa chữa bị kéo dài</text>
 </svg>

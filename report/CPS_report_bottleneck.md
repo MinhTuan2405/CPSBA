@@ -45,47 +45,41 @@ Quy trình hiện tại có nhiều chỗ máy phải nằm chờ mà không ai 
 
 ## 2. Nguyên nhân và đề xuất giải pháp
 
-Sơ đồ nhân quả dưới đây xếp các nguyên nhân làm thời gian bảo hành, sửa chữa bị kéo dài theo sáu nhóm của mô hình 6M. Nhóm Machine (công cụ) để trống vì không ghi nhận nguyên nhân nào thuộc nhóm này.
+Các vấn đề trên đến từ bốn nguyên nhân. Xử lý được một nguyên nhân là gỡ được nhiều vấn đề cùng lúc.
 
-![Sơ đồ nhân quả dựa trên mô hình 6M](CPS_report_fishbone.png)
+Sơ đồ nhân quả dưới đây cho thấy bốn nguyên nhân đó. Mỗi nhánh là một nguyên nhân, mỗi mũi tên nhỏ là một vấn đề do nguyên nhân đó gây ra.
 
-*Hình: Sơ đồ nhân – quả dựa trên mô hình 6M*
+![Sơ đồ nhân quả](CPS_report_fishbone.png)
 
-Dưới đây là nguyên nhân và giải pháp của năm nhóm còn lại.
+*Hình: Sơ đồ nhân – quả*
 
-**Con người (Man).** Nhân viên cửa hàng làm gần hết mọi việc, phải tự đoán cách xử lý tại quầy, và không ai được giao hẳn việc giao nhận máy hay báo khách. Giải pháp:
+**Nguyên nhân 1: Ở quầy phải quyết định khi chưa đủ thông tin.** Nhân viên chọn cách xử lý, chọn nơi sửa và tư vấn cho khách trước khi máy được kiểm tra kỹ thuật. Sai ở đây thì đến các khâu sau mới lộ ra. Giải pháp:
 
 - Làm sẵn một bảng tra: loại máy nào, còn bảo hành hay không, lỗi gì thì xử lý ở đâu. Nhân viên tra bảng thay vì tự đoán. Kèm theo là danh sách các lỗi cửa hàng được sửa nhanh tại chỗ.
-- Mỗi ca giao hẳn cho một người lo việc giao nhận máy và báo khách.
-- Chỉ định rõ ai ở cửa hàng được kết luận lỗi của nhà sản xuất để đổi máy mới.
-- Cho khách khai lỗi và đặt lịch trước khi đến, để bớt việc dồn tại quầy.
+- Xem kỹ bên ngoài máy ngay tại quầy, ví dụ vết nứt, móp hay dấu hiệu vào nước, và chốt nơi sửa trước khi nhận máy.
+- Nói trước với khách là có thể phải trả tiền, và hỏi luôn mức khách chấp nhận. Ví dụ: khách ghi trên phiếu "dưới 500 nghìn thì cứ sửa". Chi phí thực tế là 400 nghìn thì nơi sửa làm luôn, không phải gọi hỏi lại.
+- Dùng mẫu phiếu có các mục bắt buộc phải điền, do cửa hàng và nơi sửa cùng thống nhất, để kỹ thuật viên nhận máy là làm được ngay.
 
-**Cách làm (Method).** Máy qua tay nhiều lần, việc hướng dẫn sao lưu và việc xem linh kiện đều làm quá muộn, khách không được báo theo từng mốc nên phải tự tra cứu, và gặp tình huống bất thường thì quy trình không nói phải làm gì. Giải pháp:
+**Nguyên nhân 2: Máy qua tay nhiều lần mà không ai ghi lại lúc giao, lúc nhận và ai đang giữ máy.** Giải pháp:
 
 - Bớt số lần chuyển máy: cho cửa hàng tự sửa thêm một số lỗi hay gặp. Với lỗi phải gửi đi, cho khách chọn mang máy thẳng đến nơi sửa, cửa hàng đặt lịch giúp.
-- Gửi máy theo giờ cố định trong ngày. Ví dụ: máy nhận trước giờ chốt thì đi ngay chuyến đó, nên nhân viên nói được cho khách biết máy sẽ rời cửa hàng lúc nào.
-- Làm sớm những việc đang làm muộn. Nhắc khách sao lưu và thoát tài khoản từ ở nhà; nếu khách chưa làm thì hướng dẫn ngay lúc tiếp nhận, để khách làm trong khi nhân viên tra bảo hành. Xem có linh kiện không ngay khi kiểm tra máy, và ghi thời gian chờ linh kiện vào báo giá. Chốt nơi sửa ngay tại quầy và gửi thông tin máy đi trước, nơi sửa đồng ý nhận thì mới chuyển máy.
-- Báo cho khách ở các mốc chính: nơi sửa đã nhận máy, đã có báo giá, đã sửa xong, máy sẵn sàng để nhận. Sửa xong thì báo ngay cho cửa hàng và khách, không đợi máy về.
-- Quy định sẵn cách xử lý tình huống bất thường. Khách chưa kịp sao lưu phải ra về thì lưu lại hồ sơ, lần sau đến chỉ việc giao máy. Máy về đến cửa hàng thì nhân viên bật lên thử đúng lỗi ban đầu trước khi gọi khách; còn lỗi thì gửi sửa lại ngay và được ưu tiên.
-
-**Hồ sơ, giấy tờ (Material).** Thông tin trên phiếu ghi thiếu hoặc sai, phiếu tiếp nhận là căn cứ duy nhất để nhận máy, và có máy tra không ra thông tin bảo hành. Giải pháp:
-
-- Dùng mẫu phiếu có các mục bắt buộc phải điền, do cửa hàng và nơi sửa cùng thống nhất, để kỹ thuật viên nhận máy là làm được ngay. Xem kỹ bên ngoài máy ngay tại quầy, ví dụ vết nứt, móp hay dấu hiệu vào nước, và lưu lại cùng hồ sơ.
-- Gửi mã phiếu vào tin nhắn hoặc tài khoản của khách. Ví dụ: khách làm mất phiếu vẫn nhận được máy, sau khi xác minh bằng mã gửi về số điện thoại và giấy tờ tùy thân, có người quản lý duyệt.
-- Quy định sẵn khi tra không ra bảo hành thì tra bằng cách nào khác, ví dụ theo số điện thoại mua hàng hoặc hóa đơn, và ai là người quyết định.
-
-**Theo dõi, đo lường (Measurement).** Chỉ một trong mười hai chỗ chờ có hạn thời gian, không ai ghi lại lúc giao và lúc nhận máy, cửa hàng báo khách một lần mà không kiểm tra tin đã đến chưa, và chờ quá lâu cũng không ai nhắc. Giải pháp:
-
-- Đặt hạn và nhắc cho các chỗ chờ. Báo giá có hạn trả lời và có nhắc. Máy chờ khách đến nhận thì nhắc theo từng đợt, ghi rõ ngày hết hạn, và phải rà lại trước khi tháo linh kiện. Số lần sửa lại cũng có giới hạn.
-- Khi giao và khi nhận máy, hai bên đều quét mã trên phiếu để ghi lại thời điểm.
-- Ghi lại tin báo đã đến khách chưa. Chưa đến thì gọi điện hoặc thử kênh khác.
-- Cửa hàng và nơi sửa dùng chung một mã hồ sơ và một cách gọi tình trạng máy, để biết máy đang ở đâu và đã chờ bao lâu.
-
-**Môi trường bên ngoài (Milieu).** Máy gửi hãng thì phụ thuộc hãng, khách chậm trả lời báo giá hoặc chậm đến nhận máy, và nơi sửa còn phải phục vụ khách đến trực tiếp. Giải pháp:
-
-- Với máy gửi hãng, giữ lại mã tiếp nhận của hãng và giao một người định kỳ hỏi hãng rồi báo lại cho khách. Quy định sẵn hãng từ chối bảo hành thì báo khách thế nào.
-- Nói trước với khách là có thể phải trả tiền, và hỏi luôn mức khách chấp nhận. Ví dụ: khách ghi trên phiếu "dưới 500 nghìn thì cứ sửa". Chi phí thực tế là 400 nghìn thì nơi sửa làm luôn, không phải gọi hỏi lại.
-- Gửi báo giá qua tin nhắn để khách bấm đồng ý hoặc từ chối ngay.
+- Gửi máy theo giờ cố định trong ngày, và mỗi ca giao hẳn cho một người lo việc giao nhận máy và báo khách. Ví dụ: máy nhận trước giờ chốt thì đi ngay chuyến đó, nên nhân viên nói được cho khách biết máy sẽ rời cửa hàng lúc nào.
+- Gửi thông tin máy cho nơi sửa trước, nơi sửa đồng ý nhận thì mới chuyển máy. Khi giao và khi nhận, hai bên đều quét mã trên phiếu để ghi lại thời điểm.
+- Cửa hàng và nơi sửa dùng chung một mã hồ sơ và một cách gọi tình trạng máy. Sửa xong thì báo ngay cho cửa hàng và khách, không đợi máy về.
 - Ở nơi sửa, lỗi đơn giản và lỗi khó xếp hai hàng riêng. Thứ tự tính từ lúc khách giao máy ở cửa hàng.
+- Với máy gửi hãng, giữ lại mã tiếp nhận của hãng và giao một người định kỳ hỏi hãng rồi báo lại cho khách.
+
+**Nguyên nhân 3: Quy trình phải chờ khách ở bốn chỗ, mà không có hạn và không ai nhắc.** Bốn chỗ là: khách quyết định có giao máy không, khách chuẩn bị máy, khách đồng ý báo giá, khách đến nhận máy. Giải pháp:
+
+- Cho khách khai lỗi và đặt lịch trước khi đến. Nhắc khách sao lưu và thoát tài khoản từ ở nhà. Nếu khách chưa làm thì hướng dẫn ngay lúc tiếp nhận, để khách làm trong khi nhân viên tra bảo hành.
+- Gửi báo giá qua tin nhắn để khách bấm đồng ý hoặc từ chối ngay, có hạn trả lời và có nhắc. Báo giá ghi luôn thời gian chờ linh kiện nếu có.
+- Máy sẵn sàng là báo khách ngay, và kiểm tra khách đã nhận được tin chưa. Khách chưa đến thì nhắc lại theo từng đợt, ghi rõ ngày hết hạn, và phải rà lại trước khi tháo linh kiện.
+
+**Nguyên nhân 4: Gặp tình huống bất thường thì quy trình không nói phải làm gì.** Nhân viên phải dừng lại đi hỏi, và việc bị treo. Giải pháp:
+
+- Quy định sẵn: tra không ra bảo hành thì tra bằng cách nào khác, ai được kết luận đổi máy mới, hãng từ chối bảo hành thì báo khách thế nào.
+- Khách chưa kịp sao lưu phải ra về thì lưu lại hồ sơ, lần sau đến chỉ việc giao máy.
+- Gửi mã phiếu vào tin nhắn hoặc tài khoản của khách. Ví dụ: khách làm mất phiếu vẫn nhận được máy, sau khi xác minh bằng mã gửi về số điện thoại và giấy tờ tùy thân, có người quản lý duyệt.
+- Máy về đến cửa hàng thì nhân viên bật lên thử đúng lỗi ban đầu trước khi gọi khách. Còn lỗi thì gửi sửa lại ngay và được ưu tiên. Số lần sửa lại có giới hạn.
 
 Nên làm theo thứ tự từ dễ đến khó: trước là những việc chỉ cần đặt quy định và phân công người, sau đó là những việc phải đổi thứ tự các bước, cuối cùng là những việc cần phần mềm hoặc công cụ mới. Các giải pháp này là cơ sở để dựng mô hình To-Be.

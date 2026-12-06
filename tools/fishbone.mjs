@@ -1,4 +1,4 @@
-// Vẽ sơ đồ nhân quả (xương cá) theo mô hình 6M cho báo cáo.
+// Vẽ sơ đồ nhân quả (xương cá) cho báo cáo: mỗi nhánh là một nguyên nhân của đồ án.
 // Xuất ba tệp vào thư mục report/: SVG, PNG và bản draw.io (sửa được bằng draw.io).
 // Cách dùng: node fishbone.mjs
 import fs from 'node:fs';
@@ -12,55 +12,50 @@ const NAME = 'CPS_report_fishbone';
 
 // ---- Nội dung ----
 const EFFECT = ['Thời gian bảo hành,', 'sửa chữa bị kéo dài'];
-// Mỗi nhánh: tên nhóm 6M, tên tiếng Việt, và các nguyên nhân (mỗi nguyên nhân là các dòng chữ).
-// Nguyên nhân xếp từ đầu nhánh (xa trục) vào đến trục.
+// Mỗi nhánh là một nguyên nhân của đồ án (mục 2 của report/CPS_report_bottleneck.md).
+// Các mũi tên nhỏ là những vấn đề do nguyên nhân đó gây ra, xếp từ đầu nhánh (xa trục) vào đến trục.
 const TOP = [
-  // Nhánh Machine để trống: không ghi nhận nguyên nhân nào thuộc nhóm công cụ.
-  { name: 'Machine', vi: 'Công cụ', causes: [] },
-  { name: 'Measurement', vi: 'Theo dõi, đo lường', causes: [
-    ['Chỉ 1 trong 12 chỗ chờ', 'có hạn thời gian'],
-    ['Không ghi lại lúc giao,', 'lúc nhận máy'],
-    ['Báo khách một lần, không', 'kiểm tra tin đã đến chưa'],
-    ['Chờ quá lâu cũng', 'không ai nhắc'],
-  ] },
-  { name: 'Material', vi: 'Hồ sơ, giấy tờ', causes: [
+  { name: ['Ở quầy phải quyết định', 'khi chưa đủ thông tin'], causes: [
+    ['Nhân viên phải đoán cách xử lý', 'khi máy chưa được kiểm tra'],
+    ['Đoán sai thì khâu sau', 'phải làm lại'],
+    ['Khách không được nói trước', 'là có thể phải trả tiền'],
     ['Thông tin trên phiếu', 'ghi thiếu hoặc sai'],
-    ['Phiếu tiếp nhận là căn cứ', 'duy nhất để nhận máy'],
-    ['Tra không ra', 'thông tin bảo hành'],
+  ] },
+  { name: ['Máy qua tay nhiều lần', 'mà không ai ghi lại'], causes: [
+    ['Cửa hàng chỉ nhận rồi gửi đi,', 'máy qua tay bốn lần'],
+    ['Máy nằm ở cửa hàng', 'chờ được gửi đi'],
+    ['Lúc giao, lúc nhận máy', 'không ai ghi lại'],
+    ['Sửa xong phải đợi máy về', 'cửa hàng mới báo khách'],
   ] },
 ];
 const BOTTOM = [
-  { name: 'Milieu', vi: 'Môi trường bên ngoài', causes: [
-    ['Nơi sửa còn phục vụ', 'khách đến trực tiếp'],
-    ['Khách chậm trả lời báo giá,', 'chậm đến nhận máy'],
-    ['Phụ thuộc hãng,', 'không biết bao giờ xong'],
+  { name: ['Chờ khách mà không có hạn,', 'không ai nhắc'], causes: [
+    ['Báo khách đến nhận máy', 'một lần, không nhắc lại'],
+    ['Khách đồng ý rồi mới xem', 'có linh kiện không'],
+    ['Chờ khách đồng ý báo giá,', 'không có hạn trả lời'],
+    ['Khách đến quầy mới biết', 'phải sao lưu, thoát tài khoản'],
   ] },
-  { name: 'Man', vi: 'Con người', causes: [
-    ['Không ai được giao hẳn việc', 'giao nhận máy, báo khách'],
-    ['Nhân viên phải tự đoán', 'cách xử lý tại quầy'],
-    ['Nhân viên cửa hàng', 'làm gần hết mọi việc'],
-  ] },
-  { name: 'Method', vi: 'Cách làm', causes: [
-    ['Tình huống bất thường', 'không có bước tiếp theo'],
-    ['Khách không được báo theo', 'từng mốc, phải tự tra cứu'],
-    ['Hướng dẫn sao lưu, xem linh kiện', 'đều làm quá muộn'],
-    ['Máy qua tay nhiều lần'],
+  { name: ['Tình huống bất thường', 'không có cách xử lý'], causes: [
+    ['Máy trả về còn lỗi,', 'không có bước sửa lại'],
+    ['Khách mất phiếu thì', 'không lấy được máy'],
+    ['Không rõ ai được kết luận', 'đổi máy mới'],
+    ['Tra không ra', 'thông tin bảo hành'],
   ] },
 ];
 
 // ---- Kích thước ----
-const W = 1500;
+const W = 1300;
 const H = 840;
 const CY = 420; // trục chính
 const SPINE_X0 = 30;
 const SPINE_W = 10;
-const EFFECT_CX = 1348;
+const EFFECT_CX = 1148;
 const EFFECT_RX = 140;
 const EFFECT_RY = 68;
-const COLS = [420, 790, 1160]; // chỗ nhánh gặp trục
+const COLS = [500, 960]; // chỗ nhánh gặp trục
 const BONE_DX = 110; // nhánh lệch sang trái chừng này
 const BONE_H = 320; // nhánh cao chừng này
-const BOX_W = 190;
+const BOX_W = 264;
 const BOX_H = 60;
 const FONT = 'Arial, Helvetica, sans-serif';
 const CAUSE_SIZE = 17;
@@ -99,7 +94,7 @@ function bone(b, col, top) {
   const ox = ax - BONE_DX;
   const oy = CY + sign * BONE_H;
   shapes.lines.push({ kind: 'bone', x1: ox, y1: oy, x2: ax, y2: ay });
-  shapes.boxes.push({ x: ox - BOX_W / 2, y: top ? oy - BOX_H : oy, w: BOX_W, h: BOX_H, name: b.name, vi: b.vi });
+  shapes.boxes.push({ x: ox - BOX_W / 2, y: top ? oy - BOX_H : oy, w: BOX_W, h: BOX_H, name: b.name });
   const n = b.causes.length;
   b.causes.forEach((lines, i) => {
     const t = (i + 1) / (n + 1); // 0 = đầu nhánh, 1 = trục
@@ -119,8 +114,8 @@ BOTTOM.forEach((b, i) => bone(b, i, false));
 // ---- SVG ----
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 let svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${FONT}" role="img" aria-labelledby="fishbone-title fishbone-desc">\n`;
-svg += '  <title id="fishbone-title">Sơ đồ nhân quả theo mô hình 6M</title>\n';
-svg += `  <desc id="fishbone-desc">Sáu nhóm nguyên nhân làm ${esc(EFFECT.join(' ').toLowerCase())}.</desc>\n`;
+svg += '  <title id="fishbone-title">Sơ đồ nhân quả</title>\n';
+svg += `  <desc id="fishbone-desc">Bốn nguyên nhân làm ${esc(EFFECT.join(' ').toLowerCase())}.</desc>\n`;
 svg += '  <defs>\n';
 svg += `    <marker id="fb-arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 z" fill="${INK}"/></marker>\n`;
 svg += `    <marker id="fb-arrow-small" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="${INK}"/></marker>\n`;
@@ -146,8 +141,9 @@ for (const t of shapes.texts) {
 for (const b of shapes.boxes) {
   const cx = b.x + b.w / 2;
   svg += `  <rect x="${b.x}" y="${b.y}" width="${b.w}" height="${b.h}" rx="8" fill="#ffffff" stroke="${INK}" stroke-width="1.6"/>\n`;
-  svg += `  <text x="${cx}" y="${b.y + 26}" font-size="17" font-weight="700" text-anchor="middle" fill="${INK}">${esc(b.name)}</text>\n`;
-  svg += `  <text x="${cx}" y="${b.y + 47}" font-size="15" text-anchor="middle" fill="${INK}">${esc(b.vi)}</text>\n`;
+  b.name.forEach((s, i) => {
+    svg += `  <text x="${cx}" y="${b.y + 26 + i * 21}" font-size="16" font-weight="700" text-anchor="middle" fill="${INK}">${esc(s)}</text>\n`;
+  });
 }
 {
   const e = shapes.ellipse;
@@ -174,14 +170,14 @@ for (const t of shapes.texts) {
   vertex(t.lines.map(html).join(esc('<br>')), `text;html=1;align=right;verticalAlign=middle;fontSize=${CAUSE_SIZE};fontColor=${INK};spacing=0;`, t.right - t.width - 8, t.first - CAUSE_SIZE - 1, t.width + 8, h);
 }
 for (const b of shapes.boxes) {
-  vertex(`${esc('<b>')}${html(b.name)}${esc('</b><br><font style="font-size: 15px;">')}${html(b.vi)}${esc('</font>')}`, `rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontSize=17;fontColor=${INK};strokeColor=${INK};fillColor=#ffffff;strokeWidth=1.5;`, b.x, b.y, b.w, b.h);
+  vertex(b.name.map(html).join(esc('<br>')), `rounded=1;arcSize=20;html=1;fontSize=16;fontStyle=1;fontColor=${INK};strokeColor=${INK};fillColor=#ffffff;strokeWidth=1.5;`, b.x, b.y, b.w, b.h);
 }
 {
   const e = shapes.ellipse;
   vertex(e.lines.map(html).join(esc('<br>')), `ellipse;whiteSpace=wrap;html=1;fontSize=19;fontStyle=1;fontColor=${INK};strokeColor=${INK};fillColor=#ffffff;strokeWidth=1.5;`, e.cx - e.rx, e.cy - e.ry, e.rx * 2, e.ry * 2);
 }
 const drawio = '<mxfile host="app.diagrams.net" agent="CellphoneS BPMN tools (fishbone.mjs)">\n'
-  + '  <diagram id="fishbone-6m" name="Sơ đồ nhân quả 6M">\n'
+  + '  <diagram id="fishbone" name="Sơ đồ nhân quả">\n'
   + `    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="${W}" pageHeight="${H}" math="0" shadow="0">\n`
   + '      <root>\n        <mxCell id="0"/>\n        <mxCell id="1" parent="0"/>\n'
   + cells.join('\n') + '\n'
