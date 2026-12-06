@@ -8,7 +8,7 @@ Quy trình hiện tại có nhiều chỗ máy phải nằm chờ mà không ai 
 
 - **Máy qua tay quá nhiều lần.** Trừ lỗi sửa nhanh được tại chỗ, cửa hàng không sửa mà chỉ nhận rồi gửi đi. Máy đi từ khách đến cửa hàng, sang nơi sửa, về lại cửa hàng rồi mới về tay khách. Mỗi lần chuyển là một lần máy nằm chờ.
 - **Gửi máy lên hãng thì không biết bao giờ xong.** Cửa hàng gửi đi rồi chỉ chờ, không hỏi lại hãng, không báo gì cho khách. Ví dụ: khách gọi hỏi "máy tôi đến đâu rồi", nhân viên không có gì để trả lời.
-- **Không ai được giao việc cập nhật tình trạng máy.** Khách muốn biết thì phải tự gọi hoặc tự đến hỏi.
+- **Không ai được giao việc cập nhật tình trạng máy.** Khách không được báo, muốn biết thì phải tự tra cứu hoặc tự hỏi.
 - **Nhân viên cửa hàng làm gần hết mọi việc.** Khi đông khách, họ lo cho người đang đứng trước mặt. Những việc không có khách đứng chờ, như gửi máy đi sửa hay gọi khách đến lấy máy, bị để lại sau.
 
 **Tiếp nhận tại quầy**
@@ -67,7 +67,7 @@ Dưới đây là nguyên nhân và giải pháp của từng nhóm.
 - Làm sớm những việc đang làm muộn. Nhắc khách sao lưu và thoát tài khoản từ ở nhà; nếu khách chưa làm thì hướng dẫn ngay lúc tiếp nhận, để khách làm trong khi nhân viên tra bảo hành. Xem có linh kiện không ngay khi kiểm tra máy, và ghi thời gian chờ linh kiện vào báo giá. Chốt nơi sửa ngay tại quầy và gửi thông tin máy đi trước, nơi sửa đồng ý nhận thì mới chuyển máy.
 - Quy định sẵn cách xử lý tình huống bất thường. Khách chưa kịp sao lưu phải ra về thì lưu lại hồ sơ, lần sau đến chỉ việc giao máy. Máy về đến cửa hàng thì nhân viên bật lên thử đúng lỗi ban đầu trước khi gọi khách; còn lỗi thì gửi sửa lại ngay và được ưu tiên.
 
-**Công cụ (Machine).** Khách không được báo theo từng mốc nên phải tự hỏi, báo giá không có kênh để khách trả lời ngay, và tin báo gửi đi không biết khách đã nhận chưa. Giải pháp:
+**Công cụ (Machine).** Khách không được báo theo từng mốc nên phải tự tra cứu, báo giá không có kênh để khách trả lời ngay, và tin báo gửi đi không biết khách đã nhận chưa. Giải pháp:
 
 - Báo cho khách ở các mốc chính: nơi sửa đã nhận máy, đã có báo giá, đã sửa xong, máy sẵn sàng để nhận. Sửa xong thì báo ngay cho cửa hàng và khách, không đợi máy về.
 - Gửi báo giá qua tin nhắn để khách bấm đồng ý hoặc từ chối ngay.
@@ -85,7 +85,7 @@ Dưới đây là nguyên nhân và giải pháp của từng nhóm.
 - Khi giao và khi nhận máy, hai bên đều quét mã trên phiếu để ghi lại thời điểm.
 - Cửa hàng và nơi sửa dùng chung một mã hồ sơ và một cách gọi tình trạng máy, để biết máy đang ở đâu và đã chờ bao lâu.
 
-**Bên ngoài (Milieu).** Máy gửi hãng thì phụ thuộc hãng, khách chậm trả lời báo giá hoặc chậm đến nhận máy, và nơi sửa còn phải phục vụ khách đến trực tiếp. Giải pháp:
+**Môi trường bên ngoài (Milieu).** Máy gửi hãng thì phụ thuộc hãng, khách chậm trả lời báo giá hoặc chậm đến nhận máy, và nơi sửa còn phải phục vụ khách đến trực tiếp. Giải pháp:
 
 - Với máy gửi hãng, giữ lại mã tiếp nhận của hãng và giao một người định kỳ hỏi hãng rồi báo lại cho khách. Quy định sẵn hãng từ chối bảo hành thì báo khách thế nào.
 - Nói trước với khách là có thể phải trả tiền, và hỏi luôn mức khách chấp nhận. Ví dụ: khách ghi trên phiếu "dưới 500 nghìn thì cứ sửa". Chi phí thực tế là 400 nghìn thì nơi sửa làm luôn, không phải gọi hỏi lại.

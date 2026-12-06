@@ -45,7 +45,7 @@
   <text x="744.5" y="342.5" font-size="17" text-anchor="end" fill="#111111">Tra không ra</text>
   <text x="744.5" y="363.5" font-size="17" text-anchor="end" fill="#111111">thông tin bảo hành</text>
   <text x="1059.5" y="195.5" font-size="17" text-anchor="end" fill="#111111">Khách không được báo theo</text>
-  <text x="1059.5" y="216.5" font-size="17" text-anchor="end" fill="#111111">từng mốc, phải tự hỏi</text>
+  <text x="1059.5" y="216.5" font-size="17" text-anchor="end" fill="#111111">từng mốc, phải tự tra cứu</text>
   <text x="1087" y="269" font-size="17" text-anchor="end" fill="#111111">Báo giá không có kênh</text>
   <text x="1087" y="290" font-size="17" text-anchor="end" fill="#111111">để khách trả lời ngay</text>
   <text x="1114.5" y="342.5" font-size="17" text-anchor="end" fill="#111111">Không biết tin báo</text>
@@ -78,7 +78,7 @@
   <text x="1050" y="87" font-size="15" text-anchor="middle" fill="#111111">Công cụ</text>
   <rect x="215" y="700" width="190" height="60" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
   <text x="310" y="726" font-size="17" font-weight="700" text-anchor="middle" fill="#111111">Milieu</text>
-  <text x="310" y="747" font-size="15" text-anchor="middle" fill="#111111">Bên ngoài</text>
+  <text x="310" y="747" font-size="15" text-anchor="middle" fill="#111111">Môi trường bên ngoài</text>
   <rect x="585" y="700" width="190" height="60" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
   <text x="680" y="726" font-size="17" font-weight="700" text-anchor="middle" fill="#111111">Man</text>
   <text x="680" y="747" font-size="15" text-anchor="middle" fill="#111111">Con người</text>

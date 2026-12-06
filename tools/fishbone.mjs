@@ -26,13 +26,13 @@ const TOP = [
     ['Tra không ra', 'thông tin bảo hành'],
   ] },
   { name: 'Machine', vi: 'Công cụ', causes: [
-    ['Khách không được báo theo', 'từng mốc, phải tự hỏi'],
+    ['Khách không được báo theo', 'từng mốc, phải tự tra cứu'],
     ['Báo giá không có kênh', 'để khách trả lời ngay'],
     ['Không biết tin báo', 'đã đến khách chưa'],
   ] },
 ];
 const BOTTOM = [
-  { name: 'Milieu', vi: 'Bên ngoài', causes: [
+  { name: 'Milieu', vi: 'Môi trường bên ngoài', causes: [
     ['Nơi sửa còn phục vụ', 'khách đến trực tiếp'],
     ['Khách chậm trả lời báo giá,', 'chậm đến nhận máy'],
     ['Phụ thuộc hãng,', 'không biết bao giờ xong'],
